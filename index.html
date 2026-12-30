@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Avexa Studio</title>
+<meta name="claude:search" content="Creative agency website for Avexa Studio, with home, about, works and four project pages. Visitors browse projects, switch service pricing between project and monthly, read FAQs and try a contact form. Bold black and white layout with orange accents and full-bleed photography. Agency portfolio, studio landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Instrument+Serif:ital@1&family=Inter:wght@400;500&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{color-scheme:light;margin:0;background:#fff;color:#000;font:400 16px/1.45 Inter,Arial,sans-serif;letter-spacing:-.035em;overflow-x:clip}
+h1,h2,h3,h4,p,figure{margin:0}h1,h2,h3,h4{font-weight:500;letter-spacing:-.055em;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(40px,5.8vw,74px)}h2{font-size:clamp(38px,5.2vw,68px)}h3{font-size:clamp(34px,4.6vw,60px)}h4{font-size:clamp(28px,2.7vw,36px)}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,textarea{font:inherit;letter-spacing:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid #ff6a00;outline-offset:3px}
+.w{max-width:1360px;margin:auto;padding-inline:clamp(20px,3.4vw,40px)}.pad{padding-block:clamp(64px,8vw,104px)}.dark{background:#000;color:#fff}.soft{background:#fafafa}
+.mut{color:#605f5f}.lead{font-size:clamp(16px,1.5vw,20px);font-weight:500;line-height:1.4;color:#605f5f;letter-spacing:-.045em;max-width:27em;text-wrap:pretty}
+.mid{text-align:center;display:grid;justify-items:center;gap:20px;margin-bottom:clamp(36px,5vw,64px)}
+.pill{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:0;border-radius:99px;background:#fff;color:#000;font-weight:500;transition:background .3s,color .3s}.pill:hover{background:#ff6a00;color:#fff}
+.or{background:linear-gradient(#ff6a00,#ff5100);color:#fff}.or:hover{background:#fff;color:#000}
+[data-view][hidden]{display:none}.stripes{position:absolute;inset:0;pointer-events:none;opacity:.09;background:repeating-linear-gradient(90deg,transparent 0,#fff calc(100%/16),transparent calc(100%/16))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#bar{position:fixed;z-index:20;inset:0 0 auto;color:#000;transition:color .3s}#bar.lt,.open #bar{color:#fff}#bar .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+#bar a{font:400 17px "Dela Gothic One",Inter,sans-serif;letter-spacing:-.02em;padding:10px 0}
+#burger{width:52px;height:44px;border:0;background:none;padding:0;display:grid;place-content:center;gap:4px;justify-items:end}#burger i{width:44px;height:2px;background:currentColor;transition:transform .4s,opacity .3s}
+.open #burger i:nth-child(1){transform:translateY(6px) rotate(20deg)}.open #burger i:nth-child(2){opacity:0}.open #burger i:nth-child(3){transform:translateY(-6px) rotate(-20deg)}
+#menu{position:fixed;inset:0;z-index:15;background:#000;color:#fff;clip-path:inset(0 0 100%);visibility:hidden;transition:clip-path .7s cubic-bezier(.76,0,.24,1),visibility 0s .7s;overflow:auto}
+.open #menu{clip-path:inset(0);visibility:visible;transition-delay:0s}#menu .w{min-height:100%;display:flex;flex-direction:column;justify-content:space-between;gap:32px;padding-block:100px 36px}
+#menu nav a{display:block;font-size:clamp(36px,5.2vw,64px);font-weight:500;line-height:1.35;color:#999;transition:color .3s,padding .4s}#menu nav a:hover{color:#fff;padding-left:18px}
+#menu .foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;color:#bbb}
+</style>
+<header id="bar"><div class="w"><a href="#home" aria-label="Avexa home">AVEXA</a><button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button></div></header>
+<div id="menu"><div class="w"><nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#works">Works</a><a href="#service-pricing">Services</a><a href="#contact">Contact</a></nav><div class="foot"><span>hello@avexa.com</span><span>247 Greene Avenue, Brooklyn, NY 11238, USA</span></div></div></div>
+
+<main id="v-home" data-view>
+<style>
+#hero{position:relative;height:100svh;min-height:540px;max-height:1000px;color:#fff;overflow:hidden;background:#8bb0a1;isolation:isolate}
+#hero>img{position:absolute;inset:0;object-position:46% 20%;animation:zoom 1.8s cubic-bezier(.2,.8,.2,1)}@keyframes zoom{from{transform:scale(1.14)}}
+#hero::after{content:"";position:absolute;inset:0;z-index:-1}
+#hero .w{position:relative;height:100%;container-type:inline-size;display:flex;flex-direction:column;justify-content:space-between;padding-bottom:clamp(20px,3vw,40px)}
+#hero h1{font-size:clamp(26px,2.8vw,36px);line-height:1.2;max-width:7.6em;text-wrap:wrap;margin:clamp(100px,24vh,220px) 0 0 auto;text-align:right}
+#hero em{font:italic clamp(22px,2.2vw,28px)/1.2 "Instrument Serif",serif;letter-spacing:-.01em}
+.mark{position:absolute;inset:0;mix-blend-mode:color-dodge;color:#ff3e12;pointer-events:none}
+#hero .mark .w{justify-content:flex-end}#hero .mark+.mark{mix-blend-mode:multiply;color:#fff08a}.big{display:flex;align-items:baseline;justify-content:space-between;font-weight:500;line-height:.86;letter-spacing:-.06em;white-space:nowrap}
+.big b{font-weight:500;font-size:22.6cqw;margin-left:-.02em}.big sup{font-size:4cqw;align-self:flex-start;margin-top:1.4cqw;letter-spacing:0;line-height:1}.big span{font-size:12cqw}.sp{height:22cqw}
+@media(max-width:700px){#hero>img{object-position:50% 20%}.big{flex-wrap:wrap;justify-content:flex-start}.big b{font-size:33cqw}.big sup{font-size:6cqw}.big span{flex-basis:100%;text-align:right;font-size:27cqw;line-height:.95}.sp{height:58cqw}}
+</style>
+<section id="hero"><img src="img/hero.webp" alt="Portrait of a woman with closed eyes, orange light streaking past her face"><div class="stripes"></div>
+<div class="w"><h1>Elevate Brands Through Bold Thinking</h1><div><em>Creative strategy that drives results</em><div class="sp"></div></div></div>
+<div class="mark" aria-hidden="true"><div class="w"><div class="big"><b>Avexa</b><sup>®</sup><span>Studio</span></div></div></div><div class="mark" aria-hidden="true"><div class="w"><div class="big"><b>Avexa</b><sup>®</sup><span>Studio</span></div></div></div></section>
+
+<style>
+#scene{height:330vh}#stick{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+#stick figure{position:absolute;left:50%;top:50%;width:100%;height:100%;translate:-50% -50%;clip-path:inset(50%);will-change:clip-path}#stick img{filter:brightness(.72)}
+#stick .t{position:relative;z-index:2;text-align:center;display:grid;justify-items:center;gap:36px;padding:20px}#stick h2{max-width:10.5em;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){#scene{height:auto}#stick{position:static;height:auto;grid-template-columns:repeat(4,1fr)}#stick .t{grid-column:1/-1;padding:100px 20px}#stick figure{position:static;translate:none;height:260px;clip-path:none!important}}
+</style>
+<section id="scene" class="dark"><div id="stick"><figure><img src="img/nive.webp" alt=""></figure><figure><img src="img/crowd.webp" alt=""></figure><figure><img src="img/man.webp" alt=""></figure><figure><img src="img/flowers.webp" alt=""></figure>
+<div class="t"><h2>At Avexa Studio, strategy meets design to help brands grow with confidence.</h2><a class="pill" href="#about">Meet our team</a></div></div></section>
+
+<style>
+#ben .g{display:grid;grid-template-columns:repeat(12,1fr);gap:8px}#ben article{position:relative;overflow:hidden;min-height:380px;padding:clamp(24px,2.9vw,40px);display:flex;flex-direction:column}
+#ben h4.s{font-size:24px;letter-spacing:-.04em;margin-bottom:8px}#ben article>div{position:relative;z-index:1}#ben .bg{position:absolute;inset:0;z-index:0!important}#ben .bg img{transition:transform .9s cubic-bezier(.2,.8,.2,1)}#ben article:hover .bg img{transform:scale(1.05)}
+.b1{grid-column:span 4;grid-row:span 2;background:linear-gradient(51deg,#fafafa,#e6e6e6)}.b1 img{width:62%;height:auto;margin:auto;filter:drop-shadow(0 22px 18px #0004);transition:rotate .8s}.b1:hover img{rotate:-10deg}
+.b2{grid-column:span 4;background:radial-gradient(circle at 28% 90%,#fff9,#fff0 52%),linear-gradient(#ff6a00,#ff5100);color:#fff}.b2>img{position:absolute;width:21%;height:auto;left:15%;top:57%;transition:translate .6s}.b2:hover>img{translate:0 -20px}.b2 p{margin:auto 0 0 auto;text-align:right;width:52%}
+#ben .b3{grid-column:span 4;min-height:230px;background:linear-gradient(102deg,#000,#6d6d6d);color:#fff;flex-direction:row;align-items:center;justify-content:space-between;gap:16px}.b3 strong{display:block;font-weight:500;font-size:48px;line-height:1.2;letter-spacing:-.06em}
+.tick{display:flex;gap:10px;align-items:center;background:#fff;color:#000;border-radius:12px;padding:16px 20px 16px 14px;line-height:1.3;box-shadow:0 8px 0 -4px #ddd}.tick i{flex:none;width:34px;height:34px;border-radius:50%;background:#ff5100;display:grid;place-items:center}.tick small{font-size:14px;color:#605f5f}
+.b4{grid-column:9/span 4;grid-row:1/span 2}#ben .b5{grid-column:span 6;color:#fff;flex-direction:row;align-items:flex-end;justify-content:space-between;gap:16px}.b5 .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 20%,#000c)}.b5 p{text-align:right;max-width:10em}.b5 h4{max-width:6em}
+#ben .b6{grid-column:span 6;background:linear-gradient(97deg,#eee,#f4f4f4);flex-direction:row;align-items:flex-end;justify-content:space-between}.b6 .txt{max-width:200px}.b6::before{content:"";position:absolute;left:clamp(24px,2.9vw,40px);top:40px;width:9px;height:9px;border-radius:50%;background:#ff5100;box-shadow:12px 0 #ff5100,24px 0 #ff5100}
+.b6 .ph{position:relative;width:46%;height:200px;align-self:center}.b6 .ph img{position:absolute;width:56%;height:150px;border:5px solid #fff;box-shadow:0 12px 24px #0003;transition:rotate .6s,translate .6s}.ph img:first-child{left:0;top:4px;rotate:-2deg}.ph img:last-child{right:0;bottom:0;rotate:4deg}.b6:hover img:first-child{rotate:-9deg;translate:-8px}.b6:hover img:last-child{rotate:11deg;translate:8px}
+@media(max-width:900px){#ben .g{grid-template-columns:repeat(2,1fr)}#ben article{grid-column:auto;grid-row:auto}#ben .b3{grid-column:auto}#ben .b5,#ben .b6{grid-column:1/-1}}@media(max-width:620px){#ben .g{display:grid;grid-template-columns:1fr}#ben .b3{min-height:210px}}
+</style>
+<section id="ben" class="pad"><div class="w"><div class="mid"><h2>Our Benefits</h2><p class="lead">Where insight meets execution and strategy drives results — this is what sets us apart and defines how we deliver real value for every client.</p></div>
+<div class="g"><article class="b1"><img src="img/compass.webp" alt="Vintage compass"><div><h4 class="s">Strategy-First Approach</h4><p class="mut">Every decision is rooted in clarity, not guesswork.</p></div></article>
+<article class="b2"><h4>Quality Over<br>Quantity, Always</h4><img src="img/brush.webp" alt=""><p>We focus on fewer projects to deliver better outcomes.</p></article>
+<article class="b4"><div class="bg"><img src="img/desk.webp" alt=""></div><div><h4 class="s">Tailored Solutions</h4><p class="mut">No one-size-fits-all — everything is shaped to fit your goals.</p></div></article>
+<article class="b3"><div><strong>24/7</strong>Priority Support</div><div class="tick"><i><svg width="18" height="14" viewBox="0 0 18 14" fill="#fff" aria-hidden="true"><path d="M0 0h18L9 7zM0 2v12h18V2L9 9z"/></svg></i><span>Avexa<br><small>Support Ticket</small></span></div></article>
+<article class="b5"><div class="bg"><img src="img/team.webp" alt="Four colleagues talking around a table"></div><div><h4>Collaborative Process</h4></div><div><p>We work with you, not just for you.</p></div></article>
+<article class="b6"><div class="txt"><h4 class="s">Creative Meets Practical</h4><p class="mut">Smart design that actually works in the real world.</p></div><div class="ph"><img src="img/plans.webp" alt=""><img src="img/palette.webp" alt=""></div></article></div></div></section>
+
+<style>
+.works{padding-block:clamp(48px,5.5vw,64px)}.works .w{display:grid;gap:clamp(72px,12vw,176px)}.wk{display:grid;grid-template-columns:2fr 1fr;gap:40px}.wk figure{overflow:hidden;aspect-ratio:1.1}.wk img{transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}.wk:hover img{transform:scale(1.06)}
+.wk .i{display:flex;flex-direction:column;justify-content:space-between;text-align:right}.wk .y{color:#999;font-size:clamp(18px,1.7vw,22px);font-weight:500;text-align:left}.wk .y:last-child{text-align:right}.wk h3{margin-bottom:16px;transition:color .3s}.wk:hover h3{color:#ff6a00}.wk p{color:#ccc;max-width:19em;margin-left:auto}
+.wk:nth-child(even){grid-template-columns:1fr 2fr}.wk:nth-child(even) figure{order:2}.wk:nth-child(even) .i{text-align:left}.wk:nth-child(even) p{margin-left:0}
+@media(max-width:760px){.wk,.wk:nth-child(even){grid-template-columns:1fr;gap:20px}.wk:nth-child(even) figure{order:0}.wk .i,.wk .y:last-child{text-align:left;gap:20px}.wk p{margin-left:0}}
+</style>
+<section class="works dark"><div class="w" data-works></div></section>
+
+<style>
+#service-pricing .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:56px}#service-pricing .lead{margin-top:16px}
+#tabs{display:flex;background:#f4f4f4;border-radius:99px;padding:4px}#tabs button{min-height:48px;padding:0 24px;border:0;border-radius:99px;background:none;font-weight:500}#tabs [aria-pressed=true]{background:#000;color:#fff}
+.sv{border-top:1px solid #e6e6e6}.sv:last-child{border-bottom:1px solid #e6e6e6}.sv button{width:100%;border:0;background:none;text-align:left;padding:26px 0;display:grid;grid-template-columns:4.2fr 4fr 2fr;gap:20px;align-items:center}
+.sv span{color:#605f5f;max-width:24em}.sv b{font:500 clamp(30px,3.6vw,48px)/1 Inter,sans-serif;letter-spacing:-.06em;text-align:right;color:#aeaeae;transition:color .3s}.sv.on b,.sv:hover b{color:#000}
+.dr{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .5s cubic-bezier(.3,.8,.2,1),visibility .5s}.sv.on .dr{grid-template-rows:1fr;visibility:visible}.dr>div{overflow:hidden;display:grid;grid-template-columns:4.2fr 6fr;gap:20px}.dr img{width:min(100%,360px);height:150px}.dr ul{list-style:none;margin:0;padding:0 0 32px;display:grid;gap:9px;align-content:start}.dr li::before{content:"";display:inline-block;width:11px;height:5px;border:solid #ff6a00;border-width:0 0 2px 2px;rotate:-45deg;margin-right:12px;translate:0 -4px}
+@media(max-width:760px){.sv button{grid-template-columns:1fr auto}.sv span{grid-row:2;grid-column:1/-1}.dr>div{grid-template-columns:1fr}.dr img{width:100%;height:190px}#tabs{width:100%}#tabs button{flex:1}}
+</style>
+<section id="service-pricing" class="pad"><div class="w"><div class="top"><div><h2>Service &amp; Pricing</h2><p class="lead">From brand development to business strategy, our services are crafted to help you move forward with clarity and confidence.</p></div><div id="tabs" role="group" aria-label="Pricing"><button id="t0" aria-pressed="true">Project-based</button><button id="t1" aria-pressed="false">Monthly</button></div></div><div id="svs"></div></div></section>
+
+<style>
+#car{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}#car article{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:1fr 1.75fr;gap:clamp(28px,8vw,110px);align-items:center}
+#car .c{background:#fff;padding:16px 16px 22px}#car .c img{aspect-ratio:1.1;height:auto}#car .c h4{font-size:22px;letter-spacing:-.04em;margin:18px 6px 4px}#car .c p{margin:0 6px}#car q{quotes:none;display:block;font-size:clamp(26px,2.7vw,36px);font-weight:500;line-height:1.2;letter-spacing:-.055em;margin-bottom:22px}
+.ctl{display:flex;justify-content:center;gap:10px;margin-top:36px}.ctl button{width:48px;height:48px;border-radius:50%;border:0;background:#000;color:#fff}.ctl button:hover{background:#ff6a00}@media(max-width:760px){#car article{grid-template-columns:1fr;align-items:start}}
+</style>
+<section class="soft pad"><div class="w"><div class="mid"><h2>Client Stories</h2><p class="lead">Real stories from businesses we’ve partnered with to create lasting success.</p></div>
+<div id="car" tabindex="0" aria-label="Client stories"></div><div class="ctl"><button id="prev" aria-label="Previous story">←</button><button id="next" aria-label="Next story">→</button></div></div></section>
+
+<style>
+#faq .w{display:grid;grid-template-columns:1fr 1.75fr;gap:clamp(32px,8vw,110px)}#faq .lead{margin-top:20px}#faq details{border-bottom:1px solid #e6e6e6}#faq summary{list-style:none;cursor:pointer;padding:22px 0;font-size:18px;font-weight:500;letter-spacing:-.04em;display:flex;gap:18px}#faq summary::-webkit-details-marker{display:none}#faq summary::before{content:"+";color:#ff6a00;font-size:24px;line-height:1;transition:rotate .3s}#faq [open] summary::before{rotate:45deg}#faq details p{padding:0 0 24px 32px;color:#605f5f;max-width:36em}@media(max-width:760px){#faq .w{grid-template-columns:1fr}}
+</style>
+<section id="faq" class="pad"><div class="w"><div><h2>All the Details, Explained</h2><p class="lead">Find quick answers to the most common questions about our services and process.</p></div><div id="qs"></div></div></section>
+
+<style>
+#contact .w{display:grid;grid-template-columns:1.4fr 1fr;gap:8px}#contact form{background:linear-gradient(#212121,#000);padding:clamp(26px,4vw,52px);display:grid;gap:26px}#contact .lead{color:#bbb;margin:14px 0 14px;max-width:18em}#contact label{display:grid;gap:4px;font-weight:500}
+#contact input,#contact textarea{width:100%;background:none;border:0;border-bottom:1px solid #fff4;padding:12px 0;font-weight:400;border-radius:0}#contact ::placeholder,footer ::placeholder{color:#999}#contact textarea{min-height:110px;resize:vertical}#contact .pill{justify-self:start}.say{min-height:1.5em;color:#ffb27a}
+#contact figure{position:relative;min-height:480px}#contact figure img{position:absolute;inset:0}#contact figcaption{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-end;gap:4px;padding:36px;font-size:24px;font-weight:500;background:linear-gradient(#0000 40%,#000)}#contact figcaption b{font:500 clamp(28px,2.7vw,36px)/1.2 Inter,sans-serif;letter-spacing:-.06em}@media(max-width:760px){#contact .w{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="dark pad"><div class="w"><form novalidate><div><h2>Contact Us</h2><p class="lead">Reach out today and let’s start building something remarkable.</p></div><label for="cn">Name<input id="cn" autocomplete="name" placeholder="Jane Smith"></label><label for="ce">Email<input id="ce" type="email" autocomplete="email" placeholder="Enter email address"></label><label for="cm">Message<textarea id="cm" placeholder="Enter your message"></textarea></label><button class="pill or">Submit</button><p class="say" role="status"></p></form>
+<figure><img src="img/contact.webp" alt="Six people working around a laptop"><figcaption><span>206-555-0148</span><b>hello@avexa.com</b></figcaption></figure></div></section>
+</main>
+
+<main id="v-about" data-view hidden>
+<style>
+.intro{padding-block:clamp(130px,14vw,176px) 48px}.intro h1{max-width:10.6em}.intro .r{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px;margin-top:clamp(40px,6vw,72px)}.intro .lead{max-width:26em;text-align:right}.av{display:flex}.av a,.av span{width:54px;height:54px;border-radius:50%;overflow:hidden;border:2px solid #fff;margin-right:-14px;transition:translate .3s}.av a:hover{translate:0 -8px}.intro small{display:block;font-size:15px;margin-top:8px;color:#605f5f}
+.wide{height:clamp(300px,40vw,560px);overflow:hidden}#aw{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(32px,8vw,120px)}#aw .lead{margin-top:18px}.aw{display:grid;grid-template-columns:1fr auto;gap:6px 20px;padding:26px 0;border-bottom:1px solid #e6e6e6}.aw:first-child{padding-top:0}.aw h4{font-size:22px;letter-spacing:-.04em}.aw p{color:#605f5f;max-width:27em}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center;padding-top:48px;color:#605f5f}.nums b{display:block;font:500 clamp(42px,6vw,80px)/1.1 Inter,sans-serif;letter-spacing:-.06em;color:#1a1a1a;font-variant-numeric:tabular-nums}
+.tm{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.tm figure{position:relative;aspect-ratio:.75;overflow:hidden}.tm img{transition:transform .9s}.tm figure:hover img{transform:scale(1.05)}.tm figcaption{position:absolute;inset:auto 0 0;padding:70px 20px 20px;color:#fff;background:linear-gradient(#0000,#000c)}.tm b{display:block;font-weight:500;font-size:22px}
+.say2{position:relative;margin:32px clamp(16px,2.6vw,32px);height:clamp(380px,46vw,600px);display:grid;place-items:center;color:#fff;text-align:center;overflow:hidden}.say2 img{position:absolute;inset:0;filter:brightness(.42)}.say2 h4{position:relative;max-width:14em;padding:20px}
+@media(max-width:760px){#aw{grid-template-columns:1fr}.tm{grid-template-columns:repeat(2,1fr)}.intro .lead{text-align:left}}@media(max-width:480px){.nums{grid-template-columns:1fr}.tm{grid-template-columns:1fr}.tm figure{aspect-ratio:.95}}
+</style>
+<section class="intro"><div class="w"><h1>We craft purposeful strategies and designs that drive real results.</h1><div class="r"><div><div class="av"><span><img src="img/p1.webp" alt=""></span><span><img src="img/p2.webp" alt=""></span><span><img src="img/p4.webp" alt=""></span><span><img src="img/p3.webp" alt=""></span></div><small>Trusted by 3k+ customers</small></div><p class="lead">From brand strategy to digital execution, we blend creativity with clarity to help brands grow. Every project is built on collaboration, insight, and bold thinking.</p></div></div></section>
+<div class="wide"><img src="img/crowd.webp" alt="Blurred figures walking past glowing orange columns"></div>
+<section class="pad"><div class="w" id="aw"><div><h2>What We Achieved</h2><p class="lead">Where insight meets execution, and strategy drives results. This is how we differ from other teams.</p></div><div><div id="awl"></div><div class="nums"><div><b data-n="350">350+</b>Projects Completed</div><div><b data-n="12">12+</b>International Awards</div><div><b data-n="65">65%</b>Return Client Rate</div></div></div></div></section>
+<section class="soft pad"><div class="w"><div class="mid"><h2>Meet Our Team</h2><p class="lead">Where insight meets execution, and strategy drives results. This is how we differ from other teams.</p></div><div class="tm" id="tm"></div></div></section>
+<div class="say2"><img src="img/team.webp" alt=""><h4>A multidisciplinary team helping brands grow through clear strategy and focused execution.</h4></div>
+</main>
+
+<main id="v-works" data-view hidden><section class="intro"><div class="w"><h1>A curated collection of our boldest and most impactful projects.</h1><div class="r"><div class="av" id="wav"></div><p class="lead">Every project is rooted in strategy, built with intention, and crafted to help our clients grow, connect with their audience, and stand out in a crowded market.</p></div></div></section><section class="works dark"><div class="w" data-works></div></section></main>
+
+<main id="v-case" data-view hidden>
+<style>
+#ch{padding:90px 0 56px}#ch .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,5vw,64px) 24px}#ch figure{grid-column:2;aspect-ratio:1.69;overflow:hidden}#ch .tt{align-self:end;grid-column:1}#ch .lead{color:#bbb;margin-top:28px}#ch dl{margin:0;text-align:right;display:grid;gap:18px}#ch dt{color:#bbb}#ch dd{margin:0;font-size:22px;font-weight:500;letter-spacing:-.04em}
+.cs{display:grid;grid-template-columns:1fr 2fr;gap:20px;margin-bottom:clamp(56px,7vw,88px)}.cs>em{font:italic 28px/1.2 "Instrument Serif",serif;letter-spacing:-.01em;color:#605f5f}.cs>em::before{content:"";display:inline-block;width:40px;height:1px;background:#bbb;margin-right:10px;vertical-align:middle}.cs p{color:#605f5f;line-height:1.5;margin:18px 0 32px;max-width:46em}.cs img{height:auto;aspect-ratio:1.86}.nx{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid #e6e6e6;padding-top:32px}.nx a:last-child{font-size:clamp(24px,2.7vw,36px);font-weight:500;letter-spacing:-.055em;text-align:right}.nx a:hover{color:#d94800}.nx a{padding:10px 0}
+@media(max-width:760px){.cs{grid-template-columns:1fr}#ch .w{grid-template-columns:1fr}#ch figure{grid-column:1}#ch dl{text-align:left;grid-template-columns:1fr 1fr}}
+</style>
+<section id="ch" class="dark"><div class="w"><figure><img id="ci" alt=""></figure><div class="tt"><h1 id="ct"></h1><p class="lead" id="cd"></p></div><dl id="cl"></dl></div></section><section class="pad"><div class="w" id="cb"></div></section></main>
+
+<style>
+footer{position:relative;background:#000;color:#fff;overflow:hidden}footer>img{height:clamp(240px,24vw,340px);object-position:50% 38%;mask-image:linear-gradient(#000 30%,transparent)}footer .w{position:relative;container-type:inline-size;padding-bottom:20px}
+.fr{display:flex;flex-wrap:wrap;justify-content:space-between;gap:40px;margin-bottom:44px}.fr form{flex:0 1 560px}.fr h4{color:#999;max-width:12em}.sub{display:flex;border-bottom:1px solid #fff4;margin-top:28px;padding-bottom:12px}.sub input{flex:1;background:none;border:0;min-height:44px}.sub button{width:44px;height:44px;border-radius:50%;border:0;background:#ff6a00;color:#fff}.fr nav{text-align:right;font-size:20px;font-weight:500}.fr nav a{display:block;padding:5px 0}.fr nav a:hover{color:#ff6a00}.fr nav small{display:block;color:#aaa;font-size:14px;font-weight:400;margin-top:12px}.fr nav small a{padding:0;text-decoration:underline}
+.end{font-size:18.3cqw;font-weight:500;letter-spacing:-.06em;line-height:1;white-space:nowrap;margin-left:-.05em}.note{color:#999;font-size:13px;letter-spacing:-.01em;margin-top:12px}@media(max-width:600px){.fr nav{text-align:left}}
+</style>
+<footer><img src="img/glow.webp" alt="" loading="lazy"><div class="stripes"></div><div class="w"><div class="fr"><form novalidate><h4>Ready to bring your vision to life? Subscribe to our newsletter for weekly insights.</h4><div class="sub"><input id="nl" type="email" aria-label="Email address" autocomplete="email" placeholder="name@email.com"><button aria-label="Subscribe">→</button></div><p class="say" role="status"></p></form><nav aria-label="Footer"><a href="#home">Home</a><a href="#about">About</a><a href="#works">Works</a><a href="#service-pricing">Services</a><a href="#contact">Contact</a><small>Designed by <a href="https://lunisdesign.com" style="display:inline">Lunis</a>.</small></nav></div><div class="end" aria-hidden="true">Avexa Studio</div><p class="note">Projects, people, awards, figures and prices on this site are sample content.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),all=s=>[...document.querySelectorAll(s)],calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const works=[
+{id:'arcworks-collective',t:'Arcworks Collective',s:'Brand Design',c:'Pretty Studio',im:'arc',d:'Brand positioning and website redesign for a creative co-working space blending art, tech, and community.',b:[
+['Introduction','A Refreshed Digital Presence','Arcworks Collective approached Avexa Studio seeking a refreshed digital presence that matched their bold vision as an architecture and design firm. They needed more than just a website — they wanted an experience that showcased their projects with impact and clarity.','c1'],
+['Our Solution','Interactive Project Galleries','We crafted a custom web design that put Arcworks’ work at the forefront with large imagery and interactive project galleries. Our designers focused on intuitive navigation and clean typography to let their portfolio shine without distraction.','man'],
+['Outcome','A Digital Home That Evolves','Our partnership didn’t stop at launch — we continue to monitor performance and refine where needed. Arcworks Collective now has a digital home that evolves with them and supports their ambitions.','c2']]},
+{id:'studio-nive',t:'Studio Nive',s:'Content Consulting',c:'Nive Work',im:'nive',d:'Creative direction and brand identity for a fashion-focused design studio entering the global market.',b:[
+['Introduction','Defining a Premium Creative Identity','Studio Nive, a boutique creative agency, came to Avexa Studio looking to sharpen their brand and digital touchpoints. With a growing roster of clients, they wanted a clear, compelling identity to match their reputation for fresh ideas and high-end creative direction.','c3'],
+['Brand Refresh','Building a Brand System That Lasts','To reimagine Studio Nive’s brand, we focused on defining a distinct visual language that reflected their playful yet refined aesthetic. We crafted a new logo, typography system, and color palette that felt both modern and timeless.','c4'],
+['Impact','Continued Momentum','Studio Nive continues to build on this momentum, expanding their creative services while staying anchored by a brand that truly represents who they are. Avexa Studio remains their trusted partner for ongoing updates and creative support.','c5']]},
+{id:'fieldtone-projects',t:'Fieldtone Projects',s:'Brand Design',c:'Veltrix',im:'chair',d:'Naming, strategy, and identity for a boutique architecture firm emphasizing simplicity, landscape, and form.',b:[
+['Introduction','Clarifying the Mission for Impact','Fieldtone Projects, a sustainable development firm, partnered with Avexa Studio to boost their online presence and better communicate their mission-driven approach. Their original website struggled to convey the scope and impact of their projects, which focus on urban green spaces and community wellbeing.','c6'],
+['Design & Content Strategy','Blending Design with Storytelling and Strategy','Our approach combined striking visuals with clear, compelling storytelling. We designed a sleek, modern site featuring project case studies, impact statistics, and community testimonials. The CMS allowed their team to easily update project progress and share news with stakeholders.','c7'],
+['Results','Delivering Growth and Community Value','The partnership with Avexa Studio set the stage for long-term growth and deeper community impact — and we continue to support Fieldtone with ongoing content strategy and digital updates.','c8']]},
+{id:'morrow-reed',t:'Morrow & Reed',s:'Digital Ads',c:'Reed',im:'office',d:'Web presence and client pitch materials for a forward-thinking business consulting group focused on leadership and growth.',b:[
+['Introduction','Reimagining an Established Consulting Brand','Morrow & Reed, an upscale consulting firm, turned to Avexa Studio for a complete digital and visual overhaul. Known for their discreet yet transformative work with high-profile clients, their outdated site and scattered brand identity didn’t reflect the caliber of service they delivered.','c8'],
+['Rebranding & Web Build','Crafting a Sophisticated Digital Experience','We started by developing a fresh visual identity — an elegant wordmark, refined color palette, and updated typography that spoke to their reputation for excellence. Next, we mapped out a website architecture that clearly outlined their consulting offerings.','c9'],
+['The Outcome','Positioning for the Next Chapter of Growth','Internally, the clear messaging and visuals have streamlined their pitch process and marketing efforts. Morrow & Reed now stands out in a crowded market with a digital identity that matches their reputation for excellence and discretion.','c5']]}];
+const e=s=>s.replace(/&/g,'&amp;');
+all('[data-works]').forEach(n=>n.innerHTML=works.map(w=>`<a class="wk" href="#${w.id}"><figure><img src="img/${w.im}.webp" alt="" loading="lazy"></figure><div class="i"><div class="y">/ 2025</div><div><h3>${e(w.t)}</h3><p>${w.d}</p></div><div class="y">/ ${w.s}</div></div></a>`).join(''));
+$('wav').innerHTML=works.map(w=>`<a href="#${w.id}" aria-label="${e(w.t)}"><img src="img/${w.im}.webp" alt=""></a>`).join('');
+
+const sv=[['Digital Ads','Maximize visibility and results through digital campaigns that focus on conversions.','$2,800+','$800',['Campaign Setup','Audience Targeting','Budget Planning','Performance Tracking']],['Brand Design','We help define your brand’s identity to build lasting connections with your audience.','$2,500+','$500',['Positioning Workshop','Brand Guidelines','Naming & Messaging','Market Research']],['Web Design','Custom websites that blend stunning visuals with intuitive user experience.','$3,500+','$1,000',['UX Wireframing','Visual Mockups','Responsive Design','CMS Integration']],['Content Consulting','Create compelling messaging that engages, informs, and converts across all platforms.','$2,000+','$750',['Content Audit','Copywriting Support','SEO Planning','Editorial Calendar']]];
+$('svs').innerHTML=sv.map((s,i)=>`<div class="sv${i?'':' on'}"><button aria-expanded="${!i}"><h4>${s[0]}</h4><span>${s[1]}</span><b>${s[2]}</b></button><div class="dr"><div><img src="img/s${i+1}.webp" alt="" loading="lazy"><ul>${s[4].map(x=>`<li>${e(x)}</li>`).join('')}</ul></div></div></div>`).join('');
+const rows=all('.sv');rows.forEach(r=>r.firstChild.onclick=()=>{const was=r.classList.contains('on');rows.forEach(x=>{const on=x===r&&!was;x.classList.toggle('on',on);x.firstChild.setAttribute('aria-expanded',on)})});
+[0,1].forEach(k=>$('t'+k).onclick=()=>{[0,1].forEach(j=>$('t'+j).setAttribute('aria-pressed',j===k));rows.forEach((r,i)=>r.querySelector('b').textContent=sv[i][2+k])});
+
+$('car').innerHTML=[['c3','Brand strategy and web design'],['c7','Growth marketing and content consulting'],['c5','Custom website design']].map((s,i)=>`<article><div class="c"><img src="img/${s[0]}.webp" alt=""><h4>Client name</h4><p class="mut">Role, company</p></div><div><q>Your client’s own words go here. Two short sentences on what changed work best.</q><p class="mut">Placeholder ${i+1} of 3. Service: ${s[1].toLowerCase()}.</p></div></article>`).join('');
+const go=d=>{const c=$('car'),n=c.children.length,i=(Math.round(c.scrollLeft/c.clientWidth)+d+n)%n;c.scrollTo({left:i*c.clientWidth,behavior:calm?'auto':'smooth'})};
+$('prev').onclick=()=>go(-1);$('next').onclick=()=>go(1);$('car').onkeydown=x=>{if(x.key==='ArrowRight'||x.key==='ArrowLeft'){x.preventDefault();go(x.key==='ArrowRight'?1:-1)}};
+
+$('qs').innerHTML=[['Do you work with outside partners or in-house teams?','Yes, we have a trusted network of professionals, but we’re also happy to collaborate with your preferred team.'],['Is there a minimum project size or budget?','We work on projects of all sizes, though we typically recommend a minimum budget to ensure quality results.'],['How do I get started with a project?','Simply reach out through our contact form. We’ll schedule a consultation to discuss your needs and next steps.'],['Do you offer both brand and web design services?','Yes, we provide a full range of services, from brand identity to websites, content and digital campaigns.'],['How involved will I be in the design process?','We collaborate closely with you at every step to ensure the final result reflects your vision and needs.'],['What’s the typical project timeline?','Timelines vary based on project size, but most projects take between 4–12 weeks from start to finish.']].map((q,i)=>`<details name="faq"${i?'':' open'}><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('');
+$('awl').innerHTML=[['Digital Excellence Award',2022,'Recognized for outstanding innovation in digital strategy and creative marketing campaigns.'],['Best Brand Identity',2021,'Honored for exceptional work in creating impactful, memorable brand identities for emerging businesses.'],['Creative Agency of the Year',2023,'Awarded for pushing the boundaries of digital design and delivering measurable client success.'],['Web Design Innovator',2022,'Celebrated for user-first, visually striking web design that elevates brands online.'],['Content Marketing Honor',2020,'Acknowledged for crafting compelling, results-driven content strategies that engage and convert audiences.']].map(a=>`<div class="aw"><h4>${a[0]}</h4><span>${a[1]}</span><p>${a[2]}</p></div>`).join('');
+$('tm').innerHTML=[['Sophia Reynolds','Founder & CEO'],['Ethan Moore','Project Manager'],['Lucas Rivera','Creative Director'],['Emily Chen','Lead Designer']].map((p,i)=>`<figure><img src="img/p${i+1}.webp" alt="" loading="lazy"><figcaption><b>${p[0]}</b>${e(p[1])}</figcaption></figure>`).join('');
+
+all('form').forEach(f=>f.onsubmit=x=>{x.preventDefault();const s=f.querySelector('.say'),m=f.querySelector('[type=email]'),bad=[...f.querySelectorAll('input,textarea')].find(i=>!i.value.trim())||(!m.checkValidity()&&m);if(bad){s.textContent=bad===m?'Enter a valid email address.':'Fill in every field first.';bad.focus();return}f.reset();s.textContent='The form works, but nothing was sent. Connect it to an inbox before launch.'});
+
+const menu=o=>{document.body.classList.toggle('open',o);$('burger').setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};
+$('burger').onclick=()=>menu(!document.body.classList.contains('open'));addEventListener('keydown',x=>x.key==='Escape'&&menu(false));
+const show=()=>{menu(false);const h=location.hash.slice(1)||'home',k=works.findIndex(w=>w.id===h),v=k>=0?'case':h==='about'||h==='works'?h:'home';
+all('[data-view]').forEach(m=>m.hidden=m.id!=='v-'+v);
+if(k>=0){const w=works[k],n=works[(k+1)%works.length];$('ci').src=`img/${w.im}.webp`;$('ct').textContent=w.t;$('cd').textContent=w.d;$('cl').innerHTML=[['Client',w.c],['Service',w.s],['Year','2025'],['Duration','6 Months']].map(a=>`<div><dt>/${a[0]}</dt><dd>${a[1]}</dd></div>`).join('');$('cb').innerHTML=w.b.map(b=>`<div class="cs"><em>${e(b[0])}</em><div><h4>${b[1]}</h4><p>${e(b[2])}</p><img src="img/${b[3]}.webp" alt="" loading="lazy"></div></div>`).join('')+`<div class="nx"><a href="#works">← All works</a><a href="#${n.id}">${e(n.t)} →</a></div>`}
+const t=v==='home'&&h!=='home'&&$(h);if(t)t.scrollIntoView({behavior:'instant'});else scrollTo({top:0,behavior:'instant'});
+if(v==='about')count();draw()};
+const count=()=>{if(calm)return;const s=performance.now();const f=n=>{const p=Math.min(1,(n-s)/1600);all('[data-n]').forEach(b=>{b.textContent=Math.round(b.dataset.n*(1-(1-p)**3))+(b.dataset.n==='65'?'%':'+')});if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const figs=all('#stick figure');
+const draw=()=>{$('bar').classList.toggle('lt',all('.dark,#hero,.wide,.say2,footer').some(n=>{const q=n.getBoundingClientRect();return q.height&&q.top<=32&&q.bottom>32}));if(calm)return;const s=$('scene'),r=s.getBoundingClientRect(),p=Math.max(0,Math.min(1,-r.top/(r.height-innerHeight||1)));figs.forEach((g,i)=>{const q=Math.max(i?0:.24,Math.min(1,p*4.2-i));g.style.clipPath=`inset(${50-50*q}%)`})};
+addEventListener('scroll',draw,{passive:true});addEventListener('resize',draw);addEventListener('hashchange',show);
+document.addEventListener('click',x=>{const a=x.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){x.preventDefault();show()}});
+show();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
